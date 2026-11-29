@@ -1,0 +1,5 @@
+
+# Klucze podpisu – nigdy w repozytorium
+*.jks
+*.keystore
+*.p12

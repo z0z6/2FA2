@@ -27,9 +27,10 @@ Tag `v*` (np. `v1.1.0`) tworzy wydanie (Release) ze wszystkimi trzema plikami.
 
 ## Podpis aplikacji na Androida
 
-Bez dodatkowej konfiguracji APK jest podpisywany kluczem testowym z repozytorium (`android/app/debug.keystore`),
-dzięki czemu kolejne wersje instalują się jako aktualizacja i nie kasują danych.
-Lepiej ustawić własny, tajny klucz – w *Settings → Secrets and variables → Actions* dodaj:
+Wydania (tagi `v*`) są podpisywane wyłącznie własnym, tajnym kluczem z sekretów GitHub Actions – bez nich
+kompilacja wydania kończy się błędem. Zwykłe kompilacje bez sekretów dostają jednorazowy klucz debug
+i nazwę `…-TEST.apk` (tylko do testów, nie instalują się jako aktualizacja).
+Klucza podpisu nigdy nie trzymaj w repozytorium. W *Settings → Secrets and variables → Actions* dodaj:
 
 | Sekret | Zawartość |
 |---|---|
