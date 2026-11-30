@@ -20,10 +20,11 @@ Jeden wspólny interfejs (HTML/JS, wygląd w stylu iOS, po polsku) uruchamiany w
 Każdy push na `main` buduje w GitHub Actions (zakładka **Actions** → ostatnie uruchomienie → *Artifacts*):
 
 - `2FA-windows-portable` – przenośny `2FA-<wersja>-portable.exe` (dane zapisuje w folderze „2FA - dane” obok pliku .exe),
+- `2FA-windows7-x64` i `2FA-windows7-ia32` – `2FA-<wersja>-win7-x64-portable.exe` i `2FA-<wersja>-win7-ia32-portable.exe` dla Windows 7, 8 i 8.1 (64- i 32-bitowego). Działają na Electronie 22, ostatnim zgodnym z tymi systemami, który nie dostaje już poprawek bezpieczeństwa – na Windows 10 i 11 używaj zwykłej wersji,
 - `2FA-linux-AppImage` – `2FA-<wersja>-linux-x86_64.AppImage`: nadaj prawo uruchamiania (`chmod +x`) i uruchom; dane trafiają do `~/.config/2FA/dane`,
 - `2FA-android-apk` – `2FA-<wersja>-android.apk` do instalacji na telefonie (trzeba zezwolić na instalację z nieznanych źródeł).
 
-Tag `v*` (np. `v1.1.0`) tworzy wydanie (Release) ze wszystkimi trzema plikami.
+Tag `v*` (np. `v1.1.0`) tworzy wydanie (Release) ze wszystkimi pięcioma plikami.
 
 ## Podpis aplikacji na Androida
 
