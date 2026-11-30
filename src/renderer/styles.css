@@ -353,3 +353,11 @@ select.input { padding-right: 28px; appearance: none; background-image: url("dat
 .qr-export .note { align-self: stretch; }
 .select-all { display: flex; align-items: center; gap: 12px; padding: 0 14px; font-weight: 600; font-size: 14px; }
 .import-row.disabled { opacity: .55; }
+
+/* Starsze silniki bez color-mix() (Electron 22 w wersji dla Windows 7 = Chromium 108):
+   deklaracja z color-mix(var(...)) staje się tam nieważna i tło znika, więc podajemy zwykłe kolory. */
+@supports not (background: color-mix(in srgb, red 50%, blue)) {
+  .acct:hover, .row.tappable:hover, .action-item:hover { background: var(--card-press); }
+  .banner, .toast { background: var(--card); }
+  .preview.bad { background: transparent; }
+}
